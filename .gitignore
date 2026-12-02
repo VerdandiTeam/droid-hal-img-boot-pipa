@@ -1,0 +1,4 @@
+documentation.list
+/*.img
+/Image.gz-dtb
+__pycache__/
